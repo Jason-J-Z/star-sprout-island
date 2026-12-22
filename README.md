@@ -105,7 +105,7 @@ star-sprout-island/
 ├── data/starsprout.sqlite3   数据库（init_db.py 生成）
 ├── deploy/                  公网部署用：Caddyfile / nginx.conf / systemd / 启动脚本
 ├── Dockerfile               一条 docker compose up 即可上线
-└── docs/                     小白部署 / 玩法调研 / 数据库 / 素材版权 / 发布 GitHub / 升级说明 / 公网发布 / CentOS / 宝塔 / 多孩子隔离 / **v1.3~v1.8 快乐每一天升级说明**
+└── docs/                     小白部署 / 玩法调研 / 数据库 / 素材版权 
 ```
 
 ## 快速开始（3 条命令）
@@ -119,6 +119,12 @@ python3 scripts/download_assets.py     # 素材（已有则可跳过）
 python3 scripts/init_db.py             # 建库
 python3 -m uvicorn app.main:app --host 127.0.0.1 --port 8300
 ```
+## 手机平板都能访问
+想要手机平板都能访问执行以下启动命令
+python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8300
+## 如何获取具体ip
+windows:开始-->运行-->输入cmd点击确认-->输入ipconfig回车 查看 IPv4 地址后的ip地址
+将链接中的127.0.0.1更换为你所查到的ip,即可在手机平板的浏览器中打开
 
 打开 <http://127.0.0.1:8300/> 是孩子端，`/parent` 是家长端。首次登录用 `init_db.py` 打印出的免登录链接，或家长账号 `13800000000 / admin123`、孩子 `小朋友 / 1234`。**登录后请立刻在家长端「规则设置」修改默认密码。**
 
