@@ -1,0 +1,5 @@
+# 四个运行依赖；数据库用 Python 自带的 sqlite3，无需另外安装数据库软件
+fastapi>=0.110,<1.0
+uvicorn>=0.27,<1.0
+openpyxl>=3.1,<4.0
+python-multipart>=0.0.9,<1.0

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3f9c86">
+<title>快乐每一天 · 作业能量站</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo"><img src="/icon-192.png" alt=""><div>快乐每一天<small>作业能量站</small></div></div>
+  <div class="resbar">
+    <span class="pill sun" title="学能只能来自家长审批通过的打卡"><img src="/assets/icons/color/tint_star-swirl.svg" alt=""><span class="lab">学能</span><b id="rEnergy">0</b></span>
+    <span class="pill" title="快乐值来自闯关与苗圃，用于换道具"><img src="/assets/icons/color/tint_sparkles.svg" alt=""><span class="lab">快乐值</span><b id="rDust">0</b></span>
+    <span class="pill pink" title="连续获批打卡天数"><img src="/assets/icons/color/tint_calendar.svg" alt=""><span class="lab">连击</span><b id="rStreak">0</b>天</span>
+  </div>
+  <button class="iconbtn" id="btnDex" title="欢乐苗图鉴"><img src="/assets/icons/color/tint_open-book.svg" alt="图鉴"></button>
+  <button class="iconbtn" id="btnBadge" title="我的徽章"><img src="/assets/icons/color/tint_medal.svg" alt="徽章"></button>
+  <button class="iconbtn" id="btnShop" title="快乐商店"><img src="/assets/icons/color/tint_chest.svg" alt="快乐商店"></button>
+</header>
+
+<nav class="tabs" id="tabs"></nav>
+<main id="view"><div class="card"><div class="empty">正在把云朵铺开……</div></div></main>
+
+<div class="footer">
+  <div>快乐每一天 · 作业能量站　|　原创开源项目　|　<a href="/guide" target="_blank">玩法说明与素材致谢</a></div>
+  <div>形象、名称、题库、音效均为本项目原创或明确自由许可素材，与任何商业游戏无关。</div>
+</div>
+
+<div class="mask" id="mask"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

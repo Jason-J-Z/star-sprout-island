@@ -1,0 +1,14 @@
+{
+  "name": "快乐每一天 · 作业能量站",
+  "short_name": "快乐每一天",
+  "description": "原创的作业打卡激励小岛：完成作业 → 家长审核 → 收集欢乐苗、建造岛屿、闯关答题",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef7f6",
+  "theme_color": "#3f9c86",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

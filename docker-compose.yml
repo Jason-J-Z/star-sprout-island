@@ -1,0 +1,25 @@
+services:
+  starsprout:
+    build: .
+    image: star-sprout-island:1.1
+    container_name: starsprout
+    restart: unless-stopped
+    # 只监听本机，让 Caddy / Nginx 在外层做 HTTPS 转发（更安全）。
+    # 若想直接用 http://服务器IP:8300 访问，把下面一行换成 "8300:8300"
+    ports:
+      - "127.0.0.1:8300:8300"
+    environment:
+      STARSPROUT_HOST: 0.0.0.0
+      STARSPROUT_PORT: "8300"
+      STARSPROUT_DB: /data/starsprout.sqlite3
+      TZ: Asia/Shanghai
+    volumes:
+      # 数据库落在宿主机的 ./data 里：备份=复制这个文件夹，升级镜像也不丢数据
+      # :z 让 CentOS / Rocky 的 SELinux 允许容器读写这个目录；其他系统也兼容
+      - ./data:/data:z
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8300/api/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3

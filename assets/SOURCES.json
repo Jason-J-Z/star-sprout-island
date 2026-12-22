@@ -1,0 +1,2075 @@
+{
+  "project": "快乐每一天 · 作业能量站",
+  "generated_by": "scripts/download_assets.py",
+  "generated_at": "2026-12-22 12:39:04",
+  "policy": "只使用 CC0 / CC BY 等明确自由许可素材，或本项目原创内容；不含任何商业游戏的角色、图像、音乐与文本。",
+  "attribution_required": [
+    {
+      "file": "assets/icons/book-cover.svg",
+      "name": "book-cover",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/book-cover.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/open-book.svg",
+      "name": "open-book",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/open-book.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/brain.svg",
+      "name": "brain",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/brain.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/scroll-unfurled.svg",
+      "name": "scroll-unfurled",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/scroll-unfurled.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/hourglass.svg",
+      "name": "hourglass",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/hourglass.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/stopwatch.svg",
+      "name": "stopwatch",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/stopwatch.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/clockwork.svg",
+      "name": "clockwork",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/clockwork.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/barbed-star.svg",
+      "name": "barbed-star",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/barbed-star.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/beveled-star.svg",
+      "name": "beveled-star",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/beveled-star.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/star-swirl.svg",
+      "name": "star-swirl",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/star-swirl.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sprout.svg",
+      "name": "sprout",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sprout.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sprout-disc.svg",
+      "name": "sprout-disc",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sprout-disc.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/tree-branch.svg",
+      "name": "tree-branch",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/tree-branch.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/mushroom.svg",
+      "name": "mushroom",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/mushroom.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sun.svg",
+      "name": "sun",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sun.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/moon.svg",
+      "name": "moon",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/moon.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/cat.svg",
+      "name": "cat",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/cat.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bee.svg",
+      "name": "bee",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bee.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/butterfly.svg",
+      "name": "butterfly",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/butterfly.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bird-twitter.svg",
+      "name": "bird-twitter",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bird-twitter.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/snail.svg",
+      "name": "snail",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/snail.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/castle.svg",
+      "name": "castle",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/castle.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bridge.svg",
+      "name": "bridge",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bridge.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/black-flag.svg",
+      "name": "black-flag",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/black-flag.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/treasure-map.svg",
+      "name": "treasure-map",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/treasure-map.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/medal.svg",
+      "name": "medal",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/medal.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/trophy.svg",
+      "name": "trophy",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/trophy.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/crown.svg",
+      "name": "crown",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/crown.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/ribbon.svg",
+      "name": "ribbon",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/ribbon.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/padlock.svg",
+      "name": "padlock",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/padlock.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/key.svg",
+      "name": "key",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/key.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/gears.svg",
+      "name": "gears",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/gears.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/magnifying-glass.svg",
+      "name": "magnifying-glass",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/magnifying-glass.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/campfire.svg",
+      "name": "campfire",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/campfire.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/drop.svg",
+      "name": "drop",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/drop.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/crystal-ball.svg",
+      "name": "crystal-ball",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/crystal-ball.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/gem-chain.svg",
+      "name": "gem-chain",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/gem-chain.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/book-pile.svg",
+      "name": "book-pile",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/book-pile.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/pencil.svg",
+      "name": "pencil",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/pencil.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/calculator.svg",
+      "name": "calculator",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/calculator.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/abacus.svg",
+      "name": "abacus",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/abacus.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/checklist.svg",
+      "name": "checklist",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/checklist.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/check-mark.svg",
+      "name": "check-mark",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/check-mark.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/alarm-clock.svg",
+      "name": "alarm-clock",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/alarm-clock.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/calendar.svg",
+      "name": "calendar",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/calendar.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sparkles.svg",
+      "name": "sparkles",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/sparkles.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/two-coins.svg",
+      "name": "two-coins",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/two-coins.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/seedling.svg",
+      "name": "seedling",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/seedling.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bonsai-tree.svg",
+      "name": "bonsai-tree",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/bonsai-tree.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/carrot.svg",
+      "name": "carrot",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/carrot.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/block-house.svg",
+      "name": "block-house",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/block-house.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/chest.svg",
+      "name": "chest",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/chest.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/puzzle.svg",
+      "name": "puzzle",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/puzzle.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/backpack.svg",
+      "name": "backpack",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/backpack.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/water-drop.svg",
+      "name": "water-drop",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/water-drop.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/cancel.svg",
+      "name": "cancel",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/cancel.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/shield.svg",
+      "name": "shield",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/shield.svg",
+      "project": "https://game-icons.net"
+    }
+  ],
+  "note": "CC BY 3.0 图标必须在 CREDITS.md 与网页致谢页署名；本文件为机器可读凭证。",
+  "files": [
+    {
+      "file": "assets/icons/book-cover.svg",
+      "name": "book-cover",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/book-cover.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/open-book.svg",
+      "name": "open-book",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/open-book.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/brain.svg",
+      "name": "brain",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/brain.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/scroll-unfurled.svg",
+      "name": "scroll-unfurled",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/scroll-unfurled.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/hourglass.svg",
+      "name": "hourglass",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/hourglass.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/stopwatch.svg",
+      "name": "stopwatch",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/stopwatch.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/clockwork.svg",
+      "name": "clockwork",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/clockwork.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/barbed-star.svg",
+      "name": "barbed-star",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/barbed-star.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/beveled-star.svg",
+      "name": "beveled-star",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/beveled-star.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/star-swirl.svg",
+      "name": "star-swirl",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/star-swirl.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sprout.svg",
+      "name": "sprout",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sprout.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sprout-disc.svg",
+      "name": "sprout-disc",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sprout-disc.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/tree-branch.svg",
+      "name": "tree-branch",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/tree-branch.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/mushroom.svg",
+      "name": "mushroom",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/mushroom.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sun.svg",
+      "name": "sun",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/sun.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/moon.svg",
+      "name": "moon",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/moon.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/cat.svg",
+      "name": "cat",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/cat.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bee.svg",
+      "name": "bee",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bee.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/butterfly.svg",
+      "name": "butterfly",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/butterfly.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bird-twitter.svg",
+      "name": "bird-twitter",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bird-twitter.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/snail.svg",
+      "name": "snail",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/snail.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/castle.svg",
+      "name": "castle",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/castle.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bridge.svg",
+      "name": "bridge",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/bridge.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/black-flag.svg",
+      "name": "black-flag",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/black-flag.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/treasure-map.svg",
+      "name": "treasure-map",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/treasure-map.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/medal.svg",
+      "name": "medal",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/medal.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/trophy.svg",
+      "name": "trophy",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/trophy.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/crown.svg",
+      "name": "crown",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/crown.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/ribbon.svg",
+      "name": "ribbon",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/ribbon.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/padlock.svg",
+      "name": "padlock",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/padlock.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/key.svg",
+      "name": "key",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/key.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/gears.svg",
+      "name": "gears",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/gears.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/magnifying-glass.svg",
+      "name": "magnifying-glass",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/magnifying-glass.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/campfire.svg",
+      "name": "campfire",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/campfire.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/drop.svg",
+      "name": "drop",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/drop.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/crystal-ball.svg",
+      "name": "crystal-ball",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/crystal-ball.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/gem-chain.svg",
+      "name": "gem-chain",
+      "author": "Lorc (lorcblog.blogspot.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/gem-chain.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/book-pile.svg",
+      "name": "book-pile",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/book-pile.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/pencil.svg",
+      "name": "pencil",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/pencil.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/calculator.svg",
+      "name": "calculator",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/calculator.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/abacus.svg",
+      "name": "abacus",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/abacus.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/checklist.svg",
+      "name": "checklist",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/checklist.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/check-mark.svg",
+      "name": "check-mark",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/check-mark.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/alarm-clock.svg",
+      "name": "alarm-clock",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/alarm-clock.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/calendar.svg",
+      "name": "calendar",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/calendar.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/sparkles.svg",
+      "name": "sparkles",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/sparkles.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/two-coins.svg",
+      "name": "two-coins",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/two-coins.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/seedling.svg",
+      "name": "seedling",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/seedling.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/bonsai-tree.svg",
+      "name": "bonsai-tree",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/bonsai-tree.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/carrot.svg",
+      "name": "carrot",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/carrot.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/block-house.svg",
+      "name": "block-house",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/block-house.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/chest.svg",
+      "name": "chest",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/chest.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/puzzle.svg",
+      "name": "puzzle",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/puzzle.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/backpack.svg",
+      "name": "backpack",
+      "author": "Delapouite (delapouite.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/backpack.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/water-drop.svg",
+      "name": "water-drop",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/water-drop.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/cancel.svg",
+      "name": "cancel",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/cancel.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/shield.svg",
+      "name": "shield",
+      "author": "Sbed (opengameart.org/content/95-game-icons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://raw.githubusercontent.com/game-icons/icons/master/sbed/shield.svg",
+      "project": "https://game-icons.net"
+    },
+    {
+      "file": "assets/icons/color/tint_abacus.svg",
+      "name": "abacus",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_alarm-clock.svg",
+      "name": "alarm-clock",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_backpack.svg",
+      "name": "backpack",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_barbed-star.svg",
+      "name": "barbed-star",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_bee.svg",
+      "name": "bee",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_beveled-star.svg",
+      "name": "beveled-star",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_bird-twitter.svg",
+      "name": "bird-twitter",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_black-flag.svg",
+      "name": "black-flag",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_block-house.svg",
+      "name": "block-house",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_bonsai-tree.svg",
+      "name": "bonsai-tree",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_book-cover.svg",
+      "name": "book-cover",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_book-pile.svg",
+      "name": "book-pile",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_brain.svg",
+      "name": "brain",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_bridge.svg",
+      "name": "bridge",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_butterfly.svg",
+      "name": "butterfly",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_calculator.svg",
+      "name": "calculator",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_calendar.svg",
+      "name": "calendar",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_campfire.svg",
+      "name": "campfire",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_cancel.svg",
+      "name": "cancel",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_carrot.svg",
+      "name": "carrot",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_castle.svg",
+      "name": "castle",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_cat.svg",
+      "name": "cat",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_check-mark.svg",
+      "name": "check-mark",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_checklist.svg",
+      "name": "checklist",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_chest.svg",
+      "name": "chest",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_clockwork.svg",
+      "name": "clockwork",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_crown.svg",
+      "name": "crown",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_crystal-ball.svg",
+      "name": "crystal-ball",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_drop.svg",
+      "name": "drop",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_gears.svg",
+      "name": "gears",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_gem-chain.svg",
+      "name": "gem-chain",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_hourglass.svg",
+      "name": "hourglass",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_key.svg",
+      "name": "key",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_magnifying-glass.svg",
+      "name": "magnifying-glass",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_medal.svg",
+      "name": "medal",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_moon.svg",
+      "name": "moon",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_mushroom.svg",
+      "name": "mushroom",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_open-book.svg",
+      "name": "open-book",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_padlock.svg",
+      "name": "padlock",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_pencil.svg",
+      "name": "pencil",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_puzzle.svg",
+      "name": "puzzle",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_ribbon.svg",
+      "name": "ribbon",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_scroll-unfurled.svg",
+      "name": "scroll-unfurled",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_seedling.svg",
+      "name": "seedling",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_shield.svg",
+      "name": "shield",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_snail.svg",
+      "name": "snail",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_sparkles.svg",
+      "name": "sparkles",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_sprout-disc.svg",
+      "name": "sprout-disc",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_sprout.svg",
+      "name": "sprout",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_star-swirl.svg",
+      "name": "star-swirl",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_stopwatch.svg",
+      "name": "stopwatch",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_sun.svg",
+      "name": "sun",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_treasure-map.svg",
+      "name": "treasure-map",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_tree-branch.svg",
+      "name": "tree-branch",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_trophy.svg",
+      "name": "trophy",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_two-coins.svg",
+      "name": "two-coins",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/tint_water-drop.svg",
+      "name": "water-drop",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_abacus.svg",
+      "name": "abacus",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_alarm-clock.svg",
+      "name": "alarm-clock",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_backpack.svg",
+      "name": "backpack",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_barbed-star.svg",
+      "name": "barbed-star",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_bee.svg",
+      "name": "bee",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_beveled-star.svg",
+      "name": "beveled-star",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_bird-twitter.svg",
+      "name": "bird-twitter",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_black-flag.svg",
+      "name": "black-flag",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_block-house.svg",
+      "name": "block-house",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_bonsai-tree.svg",
+      "name": "bonsai-tree",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_book-cover.svg",
+      "name": "book-cover",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_book-pile.svg",
+      "name": "book-pile",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_brain.svg",
+      "name": "brain",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_bridge.svg",
+      "name": "bridge",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_butterfly.svg",
+      "name": "butterfly",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_calculator.svg",
+      "name": "calculator",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_calendar.svg",
+      "name": "calendar",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_campfire.svg",
+      "name": "campfire",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_cancel.svg",
+      "name": "cancel",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_carrot.svg",
+      "name": "carrot",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_castle.svg",
+      "name": "castle",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_cat.svg",
+      "name": "cat",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_check-mark.svg",
+      "name": "check-mark",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_checklist.svg",
+      "name": "checklist",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_chest.svg",
+      "name": "chest",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_clockwork.svg",
+      "name": "clockwork",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_crown.svg",
+      "name": "crown",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_crystal-ball.svg",
+      "name": "crystal-ball",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_drop.svg",
+      "name": "drop",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_gears.svg",
+      "name": "gears",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_gem-chain.svg",
+      "name": "gem-chain",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_hourglass.svg",
+      "name": "hourglass",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_key.svg",
+      "name": "key",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_magnifying-glass.svg",
+      "name": "magnifying-glass",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_medal.svg",
+      "name": "medal",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_moon.svg",
+      "name": "moon",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_mushroom.svg",
+      "name": "mushroom",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_open-book.svg",
+      "name": "open-book",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_padlock.svg",
+      "name": "padlock",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_pencil.svg",
+      "name": "pencil",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_puzzle.svg",
+      "name": "puzzle",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_ribbon.svg",
+      "name": "ribbon",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_scroll-unfurled.svg",
+      "name": "scroll-unfurled",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_seedling.svg",
+      "name": "seedling",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_shield.svg",
+      "name": "shield",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_snail.svg",
+      "name": "snail",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_sparkles.svg",
+      "name": "sparkles",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_sprout-disc.svg",
+      "name": "sprout-disc",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_sprout.svg",
+      "name": "sprout",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_star-swirl.svg",
+      "name": "star-swirl",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_stopwatch.svg",
+      "name": "stopwatch",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_sun.svg",
+      "name": "sun",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_treasure-map.svg",
+      "name": "treasure-map",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_tree-branch.svg",
+      "name": "tree-branch",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_trophy.svg",
+      "name": "trophy",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_two-coins.svg",
+      "name": "two-coins",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/icons/color/white_water-drop.svg",
+      "name": "water-drop",
+      "author": "改编自 Game Icons（见 assets/SOURCES.json 中同名条目）",
+      "license": "CC BY 3.0",
+      "modified": "已去除黑色方形背景，并把白色图形重新着色"
+    },
+    {
+      "file": "assets/sprites/01.png",
+      "name": "芽芽",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/02.png",
+      "name": "露露",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/03.png",
+      "name": "暖暖",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/04.png",
+      "name": "绵绵",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/05.png",
+      "name": "莓莓",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/06.png",
+      "name": "咕咕",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/07.png",
+      "name": "灯灯",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/08.png",
+      "name": "石石",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/09.png",
+      "name": "薄荷",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/10.png",
+      "name": "可可",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/11.png",
+      "name": "泡泡",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/12.png",
+      "name": "喵栗",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/13.png",
+      "name": "月牙",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/14.png",
+      "name": "焰焰",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/15.png",
+      "name": "铃兰",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/16.png",
+      "name": "雪团",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/17.png",
+      "name": "琥珀",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/18.png",
+      "name": "快乐值",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/19.png",
+      "name": "海盐",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/20.png",
+      "name": "松果",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/21.png",
+      "name": "极光",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/22.png",
+      "name": "流星",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/23.png",
+      "name": "银河",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/sprites/24.png",
+      "name": "启明",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/01.png",
+      "name": "欢乐小屋",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/02.png",
+      "name": "露水井",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/03.png",
+      "name": "绿叶温室",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/04.png",
+      "name": "知识书屋",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/05.png",
+      "name": "风车磨坊",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/06.png",
+      "name": "观星台",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/07.png",
+      "name": "云港灯塔",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/buildings/08.png",
+      "name": "星辉城堡",
+      "author": "本项目原创（由 scripts/download_assets.py 参数化绘制）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "web/icon-192.png",
+      "name": "应用图标",
+      "author": "本项目原创",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "web/icon-512.png",
+      "name": "应用图标",
+      "author": "本项目原创",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/audio/checkin.wav",
+      "name": "checkin",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/audio/levelup.wav",
+      "name": "levelup",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/audio/gacha.wav",
+      "name": "gacha",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/audio/stagewin.wav",
+      "name": "stagewin",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/audio/click.wav",
+      "name": "click",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    },
+    {
+      "file": "assets/audio/oops.wav",
+      "name": "oops",
+      "author": "本项目原创（由 scripts/download_assets.py 正弦波合成）",
+      "license": "CC0-1.0（作者即本项目，放弃全部权利）"
+    }
+  ]
+}

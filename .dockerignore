@@ -1,0 +1,18 @@
+# 构建镜像时不需要的东西
+.git
+.gitignore
+*.zip
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+data/*.sqlite3*
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+.backup-*/
+docs/
+*.md
+!README.md

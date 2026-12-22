@@ -1,0 +1,33 @@
+# 快乐每一天 · 作业能量站 —— systemd 服务（Linux 服务器开机自启）
+#
+# 安装（假设项目放在 /opt/star-sprout-island，虚拟环境在同目录 .venv）：
+#   sudo cp deploy/starsprout.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now starsprout
+# 查看状态 / 日志：
+#   systemctl status starsprout
+#   journalctl -u starsprout -f
+# 重启（改了代码后）：
+#   sudo systemctl restart starsprout
+
+[Unit]
+Description=Star Sprout Island (作业能量站)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/star-sprout-island
+Environment=STARSPROUT_HOST=127.0.0.1
+Environment=STARSPROUT_PORT=8300
+Environment=STARSPROUT_DB=/opt/star-sprout-island/data/starsprout.sqlite3
+Environment=TZ=Asia/Shanghai
+# 首次启动若数据库不存在，先建库（幂等）
+ExecStartPre=/opt/star-sprout-island/.venv/bin/python scripts/init_db.py
+ExecStart=/opt/star-sprout-island/.venv/bin/python -m uvicorn app.main:app \
+    --host 127.0.0.1 --port 8300 --proxy-headers --forwarded-allow-ips=*
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
