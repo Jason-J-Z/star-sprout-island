@@ -128,6 +128,10 @@ windows:开始-->运行-->输入cmd点击确认-->输入ipconfig回车 查看 IP
 
 打开 <http://127.0.0.1:8300/> 是孩子端，`/parent` 是家长端。首次登录用 `init_db.py` 打印出的免登录链接，或家长账号 `13800000000 / admin123`、孩子 `小朋友 / 1234`。**登录后请立刻在家长端「规则设置」修改默认密码。**
 
+题库数据可批量上传，具体数据可以下载案例模板，把模板丢给ai，让它帮你生成
+<img width="980" height="265" alt="image" src="https://github.com/user-attachments/assets/c76aa68e-6c19-4a5d-9eae-c3a3d193a447" />
+
+
 验证：`python3 scripts/check.py`（服务运行中），期望末行 `ALL PASSED`。
 
 ## 测试与日常维护
