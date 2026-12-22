@@ -120,6 +120,7 @@ python3 scripts/init_db.py             # 建库
 python3 -m uvicorn app.main:app --host 127.0.0.1 --port 8300
 ```
 ## 手机平板都能访问
+**需要部署的设备和你的手机平板在同一wifi下才可以**
 想要手机平板都能访问执行以下启动命令
 python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8300
 ## 如何获取具体ip
